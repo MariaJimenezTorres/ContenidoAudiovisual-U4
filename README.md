@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35490582/README.md)
-# Sistema de Contenido Audiovisual — Unidad 4
+# Sistema de Contenido Audiovisual Unidad 4
 
 Proyecto en Java sobre gestión de contenidos audiovisuales (`Pelicula`, `SerieDeTV`, `Documental`, `Actor`, `Temporada` e `Investigador`) aplicando **código limpio y refactorización**, **principios SOLID**, **patrón MVC**, **archivos CSV** y **pruebas unitarias con JUnit 5**.
 
